@@ -20,8 +20,8 @@ HTML, CSS
 ## Como rodar
 
 ```sh
-git clone https://github.com/daduara-estudos/rocketseat-pagina-404.git
-cd rocketseat-pagina-404
+git clone https://github.com/daduara-estudos/pagina-erro-404.git
+cd pagina-erro-404
 ```
 
 Abra o `index.html` no navegador. Não há build nem dependências.
